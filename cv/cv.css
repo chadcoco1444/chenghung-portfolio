@@ -1,0 +1,281 @@
+/* Shared print stylesheet for cv-en.html / cv-zh.html (timeline layout).
+   Build PDFs with: npm run build:cv
+   Latin text uses Montserrat / Open Sans (Google Fonts); CJK glyphs fall back
+   to Microsoft JhengHei, which Chrome embeds into the PDF. */
+
+@page {
+  size: A4;
+  margin: 11mm 13mm;
+}
+
+:root {
+  --navy: #1b2a3d;
+  --gold: #c08a2b;
+  --text: #2b2f36;
+  --muted: #6b7280;
+  --line: #cfd4da;
+  --head: Montserrat, 'Microsoft JhengHei', 'PingFang TC', sans-serif;
+  --body: 'Open Sans', 'Microsoft JhengHei', 'PingFang TC', Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body {
+  font: 9.2pt/1.4 var(--body);
+  color: var(--text);
+  background: #fff;
+}
+
+body.zh {
+  font-size: 9.4pt;
+  line-height: 1.55;
+}
+
+/* ---------- Header ---------- */
+h1 {
+  font: 800 25pt/1.05 var(--head);
+  color: var(--navy);
+  letter-spacing: 0.3pt;
+  text-transform: uppercase;
+}
+
+h1 .alt {
+  font-size: 13pt;
+  font-weight: 700;
+  margin-left: 8pt;
+  letter-spacing: 0;
+}
+
+.title {
+  font: 700 12pt var(--head);
+  color: var(--gold);
+  margin-top: 3pt;
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4pt 16pt;
+  margin-top: 7pt;
+  font-weight: 600;
+  font-size: 9pt;
+  color: var(--navy);
+}
+
+.contact span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5pt;
+}
+
+.contact svg {
+  width: 9pt;
+  height: 9pt;
+  fill: var(--gold);
+}
+
+/* ---------- Sections ---------- */
+h2 {
+  font: 700 12.5pt var(--head);
+  color: var(--navy);
+  text-transform: uppercase;
+  letter-spacing: 0.3pt;
+  margin: 10pt 0 5pt;
+  break-after: avoid;
+}
+
+body.zh h2 {
+  letter-spacing: 1.5pt;
+}
+
+.summary p {
+  text-align: justify;
+}
+
+.summary ul {
+  margin-top: 4pt;
+}
+
+/* Keep the whole education block on one page */
+section.edu {
+  break-inside: avoid;
+}
+
+/* ---------- Timeline (experience / education) ---------- */
+.tl {
+  display: grid;
+  grid-template-columns: 33mm 1fr;
+}
+
+.tl .when {
+  padding-right: 10pt;
+  break-inside: avoid;
+}
+
+.tl .when b {
+  display: block;
+  font: 700 9pt var(--head);
+  color: var(--navy);
+  white-space: nowrap;
+}
+
+.tl .when span {
+  display: block;
+  color: var(--muted);
+  margin-top: 3pt;
+}
+
+.tl .what {
+  position: relative;
+  padding: 0 0 6pt 16pt;
+  border-left: 1px solid var(--line);
+  break-inside: avoid;
+}
+
+.tl .what:last-child {
+  padding-bottom: 2pt;
+}
+
+.tl .what::before {
+  content: '';
+  position: absolute;
+  left: -4px;
+  top: 4pt;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--navy);
+}
+
+.role {
+  font: 400 11pt var(--head);
+  color: var(--navy);
+}
+
+.org {
+  font: 700 10pt var(--head);
+  color: var(--gold);
+  margin-top: 1pt;
+}
+
+ul {
+  margin-top: 4pt;
+  padding-left: 11pt;
+}
+
+li {
+  margin-top: 1.5pt;
+  text-align: justify;
+}
+
+li::marker {
+  color: var(--muted);
+}
+
+li b {
+  color: var(--navy);
+}
+
+/* Justified CJK stretches letter-spacing around long Latin tokens */
+body.zh li,
+body.zh .summary p {
+  text-align: left;
+}
+
+/* ---------- Key achievements ---------- */
+.ach {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 0.8fr;
+  gap: 10pt 16pt;
+  break-inside: avoid;
+}
+
+.ach > div {
+  display: flex;
+  gap: 8pt;
+}
+
+.ach svg {
+  flex: 0 0 13pt;
+  height: 13pt;
+  fill: var(--gold);
+  margin-top: 1pt;
+}
+
+.ach b {
+  display: block;
+  font: 700 9.5pt var(--head);
+  color: var(--navy);
+}
+
+.ach small {
+  display: block;
+  font-size: 8.3pt;
+  color: var(--muted);
+  line-height: 1.4;
+  margin-top: 2pt;
+}
+
+/* ---------- Skills: two-column categories with filled pills ---------- */
+.skills {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9pt 18pt;
+  break-inside: avoid;
+}
+
+.sg {
+  font: 700 9.5pt var(--head);
+  color: var(--gold);
+  margin-bottom: 4pt;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4pt;
+}
+
+.chips span {
+  font-weight: 600;
+  font-size: 8.4pt;
+  color: var(--navy);
+  background: #eef1f5;
+  border-radius: 3pt;
+  padding: 1.5pt 6pt;
+  white-space: nowrap;
+}
+
+/* ---------- Additional information ---------- */
+.addl {
+  display: grid;
+  grid-template-columns: 33mm 1fr;
+  row-gap: 3pt;
+}
+
+.addl b {
+  font: 700 9pt var(--head);
+  color: var(--navy);
+}
+
+/* Keep hyphenated tokens like Rel-17 / Tier-1 / MO-LR on one line */
+.nb {
+  white-space: nowrap;
+}
+
+@media screen {
+  body {
+    width: 210mm;
+    margin: 0 auto;
+    padding: 11mm 13mm;
+  }
+}

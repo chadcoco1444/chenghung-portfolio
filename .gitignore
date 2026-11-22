@@ -6,3 +6,9 @@ dist
 .DS_Store
 .playwright-mcp/
 .worktrees/
+
+# Personal source documents (ID numbers, transcripts) — never commit/deploy
+private/
+
+# Brainstorming companion scratch files
+.superpowers/

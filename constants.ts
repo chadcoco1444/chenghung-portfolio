@@ -214,7 +214,7 @@ export const EXPERIENCES: Experience[] = [
     id: 1,
     company: 'MediaTek Inc.',
     role: 'Senior Firmware Engineer (Protocol Stack)',
-    period: '2021 – 2025',
+    period: 'Nov 2021 – Mar 2026',
     description: [
       'Led development of Terrestrial/Non-Terrestrial Networks (NTN) and 5G RedCap cell selection features based on 3GPP R17',
       'Developed LPP Control Plane and User Plane for positioning features, maintained A-GPS modules',
@@ -227,7 +227,7 @@ export const EXPERIENCES: Experience[] = [
     id: 2,
     company: 'LITEON Technology Corp.',
     role: 'Automotive Electronic Software Engineer',
-    period: '2018 – 2021',
+    period: 'Sep 2018 – Oct 2021',
     description: [
       'Developed firmware for 15W Wireless Chargers and Head Unit Displays (HUD) on NXP and STM32 platforms',
       'Integrated overheat protection and Foreign Object Detection (FOD) for wireless charger systems',

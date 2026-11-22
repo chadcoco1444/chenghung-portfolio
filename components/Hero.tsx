@@ -65,12 +65,20 @@ const Hero: React.FC = () => {
         {/* CTA Buttons */}
         <div className="hero-animate hero-animate-delay-4 flex flex-wrap justify-center gap-5">
           <a
-            href={`${import.meta.env.BASE_URL}assets/Mediatek_CV.pdf`}
+            href={`${import.meta.env.BASE_URL}assets/Hsieh_Cheng-hung_CV_EN.pdf`}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-amber"
           >
-            Download CV
+            CV (EN)
+          </a>
+          <a
+            href={`${import.meta.env.BASE_URL}assets/Hsieh_Cheng-hung_CV_ZH.pdf`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-amber"
+          >
+            履歷 (中文)
           </a>
           <a
             href="#contact"
