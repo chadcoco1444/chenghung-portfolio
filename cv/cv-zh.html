@@ -47,15 +47,17 @@
       </p>
       <ul>
         <li>
-          <b>通訊協定：</b>專精 NR/LTE 選網（cell selection）演算法優化，嚴格依循 3GPP 規格實作
-          NAS/RRC procedure，涵蓋 <span class="nb">Rel-17</span> NTN 與 5G RedCap；具 GNSS
-          定位協定（<span class="nb">A-GPS</span>/LPP）與 GCF 認證測項經驗。曾任 Feature Project
-          Manager，統籌 L1/NAS/RRC 跨層開發至商用量產。
+          <b>通訊協定：</b>專精 NR/LTE 選網（cell selection）演算法優化，包含 cell 排序、AI
+          輔助快速回網與 50 ms 內開機找網；嚴格依循 3GPP 規格實作 NAS/RRC procedure，涵蓋
+          <span class="nb">Rel-17</span> NTN 與 5G RedCap；具 GNSS 定位協定（<span class="nb"
+            >A-GPS</span
+          >/LPP）與 GCF 認證測項經驗。曾任 Feature Project Manager，統籌 L1/NAS/RRC
+          跨層開發至商用量產。
         </li>
         <li>
-          <b>嵌入式系統：</b>以 C/C++ 於 NXP 與 STM32（ARM Cortex-M3/A7）平台開發車用無線充電器與
-          HUD 的 RTOS 韌體與 bootloader，熟悉 I2C、SPI、CAN、LIN 等介面整合與示波器、JTAG/SWD
-          硬體除錯，並遵循 ISO 26262 與 ASPICE 流程。
+          <b>嵌入式系統：</b>以 C/C++ 於 NXP 與 STM32（ARM Cortex-M3/A7）平台開發符合 Qi
+          規範的車用無線充電器與 HUD 的 RTOS 韌體與 bootloader，熟悉 I2C、SPI、CAN、LIN
+          等介面整合與示波器、JTAG/SWD 硬體除錯，並遵循 ISO 26262 與 ASPICE 流程。
         </li>
       </ul>
     </section>
@@ -67,11 +69,20 @@
         <div class="what">
           <div class="role">資深韌體工程師（通訊協定堆疊）</div>
           <div class="org">聯發科技股份有限公司（MediaTek Inc.）</div>
+          <div class="promo">三年內由韌體工程師晉升為資深韌體工程師</div>
           <ul>
             <li>
-              <b>選網（NR/LTE RRC）：</b>依據 TS 38.304/38.331 主導開發
+              <b>選網演算法（NR/LTE RRC）：</b>設計 cell 排序演算法，依量測到的 cell 品質與 OEM
+              客製需求排序候選 cell；依據 TS 38.304/38.331 主導開發
               <span class="nb">Rel-17</span> NTN 與 5G RedCap
-              選網功能；優化搜網與選網演算法以加速取得服務，降低無服務（OOS）情境下的功耗，並強化雙卡運作以降低對數據主卡的干擾。
+              選網功能，並強化雙卡運作以降低對數據主卡的干擾。
+            </li>
+            <li>
+              <b>快速回網與移動情境優化：</b>開發 AI 輔助快速回網機制，結合 MCC
+              與訊號強度資訊縮短無服務（OOS）回網時間；優化 5G 與 4G
+              之間的快速回網（inter-RAT），以及電梯／地鐵、高鐵情境的選網。<b
+                >利用學習到的 cell 歷史資訊，將開機找網時間從 200 ms 縮短至 50 ms 以內。</b
+              >
             </li>
             <li>
               <b>NAS/RRC Procedure：</b>於 RTOS 架構的數據機協定堆疊上，依循 3GPP 規格（TS
@@ -85,13 +96,17 @@
               <span class="nb">MO-LR</span>、MT-LR、SI、NI 等流程。
             </li>
             <li>
-              <b>GCF 認證與軟體品質：</b>分析並修正 GCF 認證測項（TS
-              38.523-1）失敗問題，並在開發階段即以相關測項驗證新功能；建立單元測試框架加速回歸測試，開發
-              log 解析工具加速客戶現場問題分析；修正 Coverity/UBSan 檢出問題。
+              <b>記憶體優化：</b>透過資料結構重新設計，<b>減少超過 200 KB 的數據機記憶體用量。</b>
             </li>
             <li>
-              <b>技術領導：</b>擔任 Feature Project Manager（FPM），統籌 L1/NAS/RRC
-              跨層開發，從設計推進至商用量產。
+              <b>GCF 認證與軟體品質：</b>使用 Anritsu 與 Keysight 測試系統執行 GCF 認證測項（TS
+              38.523-1）回歸測試，驗證新功能並確認既有功能未被改壞，涵蓋最新 NTN GCF
+              測項；分析並修正失敗問題。以 GoogleTest 建立單元測試框架並開發 log
+              解析工具加速客戶現場問題分析；修正 Coverity/UBSan 檢出問題。
+            </li>
+            <li>
+              <b>技術領導：</b>擔任 Feature Project Manager（FPM），與 L1、NAS、RRC
+              團隊跨部門協作，統籌新功能從設計到商用量產。
             </li>
           </ul>
         </div>
@@ -103,7 +118,8 @@
           <ul>
             <li>
               以 C/C++ 於 NXP 與 STM32（ARM Cortex-M3/A7）平台開發 15W
-              無線充電器與車用主機顯示器（Head Unit Display）的 RTOS 韌體與 bootloader。
+              無線充電器與車用主機顯示器（HUD）的 RTOS 韌體與 bootloader；無線充電器通過 Qi
+              相容性測試。
             </li>
             <li>整合無線充電系統的過溫保護與異物偵測（FOD）功能。</li>
             <li>實作 I2C、SPI、CAN、LIN 等通訊介面。</li>
@@ -121,7 +137,12 @@
           <div class="role">電機工程學系 碩士</div>
           <div class="org">國立臺灣師範大學</div>
           <ul>
-            <li>論文：利用圖形處理器與階層式平行技術加速網路入侵偵測系統</li>
+            <li>
+              論文：利用圖形處理器與階層式平行技術加速網路入侵偵測系統。以多 GPU 資料平行、CUDA
+              stream 任務平行與 PFAC 資料平行三層架構加速 Snort 字串比對，<b
+                >4 張 GPU 達 70 Gbps、較 Snort 原生 Aho-Corasick 快 40 倍</b
+              >；以 perfect hashing <b>減少 99.2% 狀態機記憶體</b>（21.8 MB → 0.17 MB）。
+            </li>
             <li>
               相關修課：平行計算、高等計算機網路、電腦網路、隨機程序、通訊系統電腦模擬、電腦視覺
             </li>
@@ -187,16 +208,17 @@
           <div class="chips">
             <span>RTOS</span><span>Bootloader</span><span>NXP MCU/MPU</span
             ><span>STM32（ARM Cortex-M3/A7）</span><span>I2C/SPI/CAN/LIN</span
-            ><span>ADC/PWM/IPC</span><span>示波器</span><span>JTAG/SWD</span><span>ISO 26262</span
-            ><span>ASPICE</span>
+            ><span>ADC/PWM/IPC</span><span>示波器</span><span>JTAG/SWD</span><span>Qi（WPC）</span
+            ><span>ISO 26262</span><span>ASPICE</span>
           </div>
         </div>
         <div>
           <div class="sg">程式、測試與工具</div>
           <div class="chips">
             <span>C/C++</span><span>Python</span><span>CUDA</span><span>POSIX Threads</span
-            ><span>Git/SVN</span><span>GCF 認證測項</span><span>單元測試框架</span
-            ><span>Coverity</span><span>UBSan</span>
+            ><span>Git/SVN</span><span>GCF 認證測項</span><span>Anritsu / Keysight 測試系統</span
+            ><span>GoogleTest</span><span>記憶體除錯</span><span>Coverity</span><span>UBSan</span
+            ><span>libFuzzer</span>
           </div>
         </div>
       </div>

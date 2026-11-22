@@ -205,7 +205,7 @@ export const PUBLICATIONS: Publication[] = [
     conference: 'IEEE International Conference on Applied System Innovation (ICASI)',
     year: 2018,
     award: 'Best Conference Paper Award',
-    pdf: 'assets/papers/ICASI2018.pdf',
+    pdf: 'assets/papers/A_Novel_Hierarchical_Parallelism_for_Accelerating_NIDS_Using_GPUs.pdf',
   },
 ];
 

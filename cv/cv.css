@@ -138,7 +138,29 @@ section.edu {
   position: relative;
   padding: 0 0 6pt 16pt;
   border-left: 1px solid var(--line);
+}
+
+/* Long entries may span pages, but never split a single bullet
+   or separate the role/company header from the first bullet. */
+.tl li {
   break-inside: avoid;
+}
+
+.role,
+.org,
+.promo {
+  break-after: avoid;
+}
+
+.promo {
+  font-size: 8.4pt;
+  font-style: italic;
+  color: var(--muted);
+  margin-top: 1pt;
+}
+
+body.zh .promo {
+  font-style: normal;
 }
 
 .tl .what:last-child {

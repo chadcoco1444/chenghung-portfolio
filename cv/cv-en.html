@@ -50,7 +50,8 @@
       <ul>
         <li>
           <b>Cellular Protocol Stack:</b> Specialized in NR/LTE cell selection algorithm
-          optimization and in implementing NAS/RRC procedures in strict conformance with 3GPP
+          optimization (cell ranking, AI-assisted fast service recovery, and sub-50 ms power-on cell
+          search) and in implementing NAS/RRC procedures in strict conformance with 3GPP
           specifications, including <span class="nb">Rel-17</span> NTN and 5G RedCap; experienced in
           GNSS positioning protocols (<span class="nb">A-GPS</span>/LPP) and GCF conformance test
           cases. As Feature Project Manager, coordinated cross-layer (L1/NAS/RRC) development
@@ -58,9 +59,10 @@
         </li>
         <li>
           <b>Embedded Systems:</b> Developed C/C++ RTOS firmware and bootloaders on NXP and STM32
-          (ARM Cortex-M3/A7) MCUs for automotive wireless chargers and head unit displays, with
-          hands-on peripheral and bus integration (I2C, SPI, CAN, LIN) and hardware-level debugging
-          (oscilloscope, JTAG/SWD), following ISO 26262 and ASPICE processes.
+          (ARM Cortex-M3/A7) MCUs for Qi-compliant automotive wireless chargers and head unit
+          displays, with hands-on peripheral and bus integration (I2C, SPI, CAN, LIN) and
+          hardware-level debugging (oscilloscope, JTAG/SWD), following ISO 26262 and ASPICE
+          processes.
         </li>
       </ul>
     </section>
@@ -72,13 +74,22 @@
         <div class="what">
           <div class="role">Senior Firmware Engineer (Protocol Stack)</div>
           <div class="org">MediaTek Inc.</div>
+          <div class="promo">Promoted from Firmware Engineer to Senior within 3 years</div>
           <ul>
             <li>
-              <b>Cell Selection (NR/LTE RRC):</b> Led development of
+              <b>Cell Selection Algorithms (NR/LTE RRC):</b> Designed cell-ranking algorithms that
+              prioritize candidate cells by measured cell quality and OEM-specific requirements; led
               <span class="nb">Rel-17</span> NTN and 5G RedCap cell selection features per TS
-              38.304/38.331. Optimized cell search and selection algorithms to accelerate service
-              acquisition, reduced power consumption in Out-of-Service (OOS) scenarios, and enhanced
-              Dual SIM operation to minimize interference on the active data SIM.
+              38.304/38.331, and enhanced Dual SIM operation to minimize interference on the active
+              data SIM.
+            </li>
+            <li>
+              <b>Fast Service Recovery &amp; Mobility Scenarios:</b> Developed AI-assisted fast
+              service recovery that combines MCC and signal-strength information to shorten
+              Out-of-Service (OOS) recovery; optimized fast return between 5G and 4G (inter-RAT) and
+              cell selection for elevator/subway and high-speed-rail scenarios.
+              <b>Reduced power-on cell search time from 200 ms to under 50 ms</b> by leveraging
+              learned cell history.
             </li>
             <li>
               <b>NAS/RRC Procedures:</b> Implemented and maintained NAS/RRC procedures on the
@@ -94,14 +105,20 @@
               SI and NI procedures.
             </li>
             <li>
-              <b>GCF Conformance &amp; Quality:</b> Debugged and resolved GCF conformance test-case
-              failures (TS 38.523-1), and validated new features against the relevant test cases
-              during development. Built unit-test frameworks that accelerated regression cycles and
-              log-parsing tools for customer field-issue triage; resolved Coverity/UBSan findings.
+              <b>Memory Optimization:</b>
+              <b>Reduced modem memory footprint by over 200 KB</b> through
+              <span class="nb">data-structure</span> redesign.
             </li>
             <li>
-              <b>Technical Leadership:</b> Served as Feature Project Manager (FPM), coordinating
-              cross-layer (L1/NAS/RRC) development from design to commercialization.
+              <b>GCF Conformance &amp; Quality:</b> Ran GCF conformance regression (TS 38.523-1) on
+              Anritsu and Keysight test systems to validate new features and catch regressions,
+              including the latest NTN GCF test cases; debugged and resolved failures. Built
+              GoogleTest-based unit-test frameworks and log-parsing tools for customer field-issue
+              triage; resolved Coverity/UBSan findings.
+            </li>
+            <li>
+              <b>Technical Leadership:</b> As Feature Project Manager (FPM), coordinated cross-team
+              development with L1, NAS, and RRC engineers from feature design to commercialization.
             </li>
           </ul>
         </div>
@@ -112,8 +129,9 @@
           <div class="org">LITEON Technology Corp.</div>
           <ul>
             <li>
-              Developed RTOS-based firmware and bootloaders for 15W wireless chargers and Head Unit
-              Displays (HUD) in C/C++ on NXP and STM32 (ARM Cortex-M3/A7) platforms.
+              Developed RTOS-based firmware and bootloaders for 15W wireless chargers and head unit
+              displays (HUD) in C/C++ on NXP and STM32 (ARM Cortex-M3/A7) platforms; the wireless
+              chargers were validated through Qi compliance testing.
             </li>
             <li>
               Integrated overheat protection and Foreign Object Detection (FOD) for wireless
@@ -135,7 +153,10 @@
           <div class="org">National Taiwan Normal University</div>
           <ul>
             <li>
-              Thesis: GPU-accelerated network intrusion detection using hierarchical parallelism
+              Thesis: Accelerated Snort NIDS pattern matching with three-level hierarchical
+              parallelism (multi-GPU data, CUDA-stream task, and PFAC data parallelism) —
+              <b>70 Gbps on 4 GPUs, 40× faster</b> than Snort's Aho-Corasick; perfect hashing
+              <b>cut state-machine memory by 99.2%</b> (21.8 MB → 0.17 MB).
             </li>
             <li>
               Relevant coursework: Parallel Computing, Advanced Computer Networks, Computer
@@ -207,7 +228,7 @@
             <span>RTOS</span><span>Bootloader</span><span>NXP MCU/MPU</span
             ><span>STM32 (ARM Cortex-M3/A7)</span><span>I2C/SPI/CAN/LIN</span
             ><span>ADC/PWM/IPC</span><span>Oscilloscope</span><span>JTAG/SWD</span
-            ><span>ISO 26262</span><span>ASPICE</span>
+            ><span>Qi (WPC)</span><span>ISO 26262</span><span>ASPICE</span>
           </div>
         </div>
         <div>
@@ -215,7 +236,9 @@
           <div class="chips">
             <span>C/C++</span><span>Python</span><span>CUDA</span><span>POSIX Threads</span
             ><span>Git/SVN</span><span>GCF Conformance Test Cases</span
-            ><span>Unit-Test Frameworks</span><span>Coverity</span><span>UBSan</span>
+            ><span>Anritsu / Keysight Test Systems</span><span>GoogleTest</span
+            ><span>Memory Debugging</span><span>Coverity</span><span>UBSan</span
+            ><span>libFuzzer</span>
           </div>
         </div>
       </div>
