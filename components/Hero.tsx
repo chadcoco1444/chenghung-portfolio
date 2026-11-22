@@ -70,15 +70,7 @@ const Hero: React.FC = () => {
             rel="noopener noreferrer"
             className="btn-amber"
           >
-            CV (EN)
-          </a>
-          <a
-            href={`${import.meta.env.BASE_URL}assets/Hsieh_Cheng-hung_CV_ZH.pdf`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-amber"
-          >
-            履歷 (中文)
+            Download CV
           </a>
           <a
             href="#contact"

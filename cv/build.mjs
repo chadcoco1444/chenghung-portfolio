@@ -24,7 +24,8 @@ if (!browser) {
 
 const jobs = [
   ['cv/cv-en.html', 'public/assets/Hsieh_Cheng-hung_CV_EN.pdf'],
-  ['cv/cv-zh.html', 'public/assets/Hsieh_Cheng-hung_CV_ZH.pdf'],
+  // Chinese CV is for local use only: private/ is gitignored and not deployed.
+  ['cv/cv-zh.html', 'private/Hsieh_Cheng-hung_CV_ZH.pdf'],
 ];
 
 for (const [src, out] of jobs) {
