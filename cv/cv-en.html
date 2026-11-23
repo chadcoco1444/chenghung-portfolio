@@ -81,7 +81,7 @@
               prioritize candidate cells by measured cell quality and OEM-specific requirements; led
               <span class="nb">Rel-17</span> NTN and 5G RedCap cell selection features per TS
               38.304/38.331, and enhanced Dual SIM operation to minimize interference on the active
-              data SIM.
+              data SIM, verified with VoNR/VoLTE MOS tests.
             </li>
             <li>
               <b>Fast Service Recovery &amp; Mobility Scenarios:</b> Developed AI-assisted fast
@@ -95,7 +95,8 @@
               <b>NAS/RRC Procedures:</b> Implemented and maintained NAS/RRC procedures on the
               modem's RTOS-based protocol stack in conformance with 3GPP specifications (TS
               24.501/24.301, 38.331/36.331); delivered customized features for the majority of
-              MediaTek's major OEM and <span class="nb">Tier-1</span> operator customers.
+              MediaTek's major OEM and <span class="nb">Tier-1</span> operator customers; analyzed 750+ customer and field issues and fixed
+              200+ bugs.
             </li>
             <li>
               <b>GNSS Positioning Protocols (<span class="nb">A-GPS</span>/LPP):</b> Developed LPP
@@ -106,19 +107,27 @@
             </li>
             <li>
               <b>Memory Optimization:</b>
-              <b>Reduced modem memory footprint by over 200 KB</b> through
+              <b>Reduced modem memory footprint by over 250 KB</b> through
               <span class="nb">data-structure</span> redesign.
             </li>
             <li>
-              <b>GCF Conformance &amp; Quality:</b> Ran GCF conformance regression (TS 38.523-1) on
-              Anritsu and Keysight test systems to validate new features and catch regressions,
-              including the latest NTN GCF test cases; debugged and resolved failures. Built
-              GoogleTest-based unit-test frameworks and log-parsing tools for customer field-issue
-              triage; resolved Coverity/UBSan findings.
+              <b>GCF Conformance:</b> Ran GCF conformance regression (TS 38.523-1) on Anritsu and
+              Keysight test systems to validate new features and catch regressions, including the
+              latest NTN GCF test cases; debugged and resolved failures.
+            </li>
+            <li>
+              <b>Test Automation &amp; Code Quality:</b> Migrated 800+ legacy unit tests to
+              GoogleTest, <b>cutting regression time from 1.5 hours to 8 minutes</b>; expanded test
+              suites by 1,000+ cases to 100% function and 80% branch coverage; developed fuzz tests
+              that uncovered 5 <span class="nb">buffer-overflow</span> and <span class="nb">out-of-bounds</span> memory bugs;
+              resolved 900+ compiler-warning violations, 26 Coverity defects and UBSan findings;
+              built a log-analysis tool that reduced CR analysis effort by 34.3%. Team owner for
+              security review, static analysis and CI workflows.
             </li>
             <li>
               <b>Technical Leadership:</b> As Feature Project Manager (FPM), coordinated cross-team
-              development with L1, NAS, and RRC engineers from feature design to commercialization.
+              development with L1, NAS, and RRC engineers from design to commercialization; delivered
+              30+ features across two product generations on schedule; mentored a new engineer.
             </li>
           </ul>
         </div>
@@ -130,7 +139,7 @@
           <ul>
             <li>
               Developed RTOS-based firmware and bootloaders for 15W wireless chargers and head unit
-              displays (HUD) in C/C++ on NXP and STM32 (ARM Cortex-M3/A7) platforms; the wireless
+              displays in C/C++ on NXP and STM32 (ARM Cortex-M3/A7) platforms; the wireless
               chargers were validated through Qi compliance testing.
             </li>
             <li>
@@ -219,7 +228,8 @@
           <div class="sg">3GPP Specifications</div>
           <div class="chips">
             <span>TS 38.331</span><span>38.304</span><span>36.331</span><span>36.304</span
-            ><span>24.501</span><span>24.301</span><span>37.355</span><span>38.523-1</span>
+            ><span>24.501</span><span>24.301</span><span>37.355</span><span>38.305</span
+            ><span>23.271</span><span>37.571-2</span><span>38.523-1</span>
           </div>
         </div>
         <div>

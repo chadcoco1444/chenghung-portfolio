@@ -54,7 +54,7 @@
         </li>
         <li>
           <b>嵌入式系統：</b>以 C/C++ 於 NXP 與 STM32（ARM Cortex-M3/A7）平台開發符合 Qi
-          規範的車用無線充電器與 HUD 的 RTOS 韌體與 bootloader，熟悉 I2C、SPI、CAN、LIN
+          規範的車用無線充電器與車用主機顯示器的 RTOS 韌體與 bootloader，熟悉 I2C、SPI、CAN、LIN
           等介面整合與示波器、JTAG/SWD 硬體除錯，並遵循 ISO 26262 與 ASPICE 流程。
         </li>
       </ul>
@@ -73,7 +73,7 @@
               <b>選網演算法（NR/LTE RRC）：</b>設計 cell 排序演算法，依量測到的 cell 品質與 OEM
               客製需求排序候選 cell；依據 TS 38.304/38.331 主導開發
               <span class="nb">Rel-17</span> NTN 與 5G RedCap
-              選網功能，並強化雙卡運作以降低對數據主卡的干擾。
+              選網功能；強化雙卡運作以降低對數據主卡的干擾，並以 VoNR/VoLTE 通話品質（MOS）驗證。
             </li>
             <li>
               <b>快速回網與移動情境優化：</b>開發 AI 輔助快速回網機制，結合 MCC
@@ -85,7 +85,7 @@
             <li>
               <b>NAS/RRC Procedure：</b>於 RTOS 架構的數據機協定堆疊上，依循 3GPP 規格（TS
               24.501/24.301、38.331/36.331）實作與維護 NAS/RRC procedure；為大部分主要 OEM
-              及一級電信商客戶交付客製功能。
+              及一級電信商客戶交付客製功能；累計分析超過 750 件客戶與現場問題，修正超過 200 個 bug。
             </li>
             <li>
               <b>GNSS 定位協定（<span class="nb">A-GPS</span>/LPP）：</b>開發 GNSS
@@ -94,17 +94,25 @@
               <span class="nb">MO-LR</span>、MT-LR、SI、NI 等流程。
             </li>
             <li>
-              <b>記憶體優化：</b>透過資料結構重新設計，<b>減少超過 200 KB 的數據機記憶體用量。</b>
+              <b>記憶體優化：</b>透過資料結構重新設計，<b>減少超過 250 KB 的數據機記憶體用量。</b>
             </li>
             <li>
-              <b>GCF 認證與軟體品質：</b>使用 Anritsu 與 Keysight 測試系統執行 GCF 認證測項（TS
+              <b>GCF 認證測試：</b>使用 Anritsu 與 Keysight 測試系統執行 GCF 認證測項（TS
               38.523-1）回歸測試，驗證新功能並確認既有功能未被改壞，涵蓋最新 NTN GCF
-              測項；分析並修正失敗問題。以 GoogleTest 建立單元測試框架並開發 log
-              解析工具加速客戶現場問題分析；修正 Coverity/UBSan 檢出問題。
+              測項；分析並修正失敗問題。
+            </li>
+            <li>
+              <b>測試自動化與程式品質：</b>將 800 多個既有單元測試遷移至 GoogleTest，<b
+                >回歸測試時間從 1.5 小時縮短至 8 分鐘</b
+              >；新增超過 1,000 個測項，達成 100% 函式覆蓋率與 80% 分支覆蓋率；開發 fuzz
+              測試，找出 5 個緩衝區溢位與記憶體越界存取 bug；修正超過 900 筆編譯器警告、26 個
+              Coverity 缺陷及 UBSan 檢出問題；開發自動化 log 分析工具，CR 分析工作量減少
+              34.3%。擔任團隊安全審查、靜態分析與 CI 測試流程的負責窗口。
             </li>
             <li>
               <b>技術領導：</b>擔任 Feature Project Manager（FPM），與 L1、NAS、RRC
-              團隊跨部門協作，統籌新功能從設計到商用量產。
+              團隊跨部門協作，統籌新功能從設計到商用量產；跨兩代產品平台交付超過 30
+              項功能，全數如期完成，並指導新人。
             </li>
           </ul>
         </div>
@@ -116,7 +124,7 @@
           <ul>
             <li>
               以 C/C++ 於 NXP 與 STM32（ARM Cortex-M3/A7）平台開發 15W
-              無線充電器與車用主機顯示器（HUD）的 RTOS 韌體與 bootloader；無線充電器通過 Qi
+              無線充電器與車用主機顯示器的 RTOS 韌體與 bootloader；無線充電器通過 Qi
               相容性測試。
             </li>
             <li>整合無線充電系統的過溫保護與異物偵測（FOD）功能。</li>
@@ -198,7 +206,8 @@
           <div class="sg">3GPP 規格</div>
           <div class="chips">
             <span>TS 38.331</span><span>38.304</span><span>36.331</span><span>36.304</span
-            ><span>24.501</span><span>24.301</span><span>37.355</span><span>38.523-1</span>
+            ><span>24.501</span><span>24.301</span><span>37.355</span><span>38.305</span
+            ><span>23.271</span><span>37.571-2</span><span>38.523-1</span>
           </div>
         </div>
         <div>
