@@ -51,7 +51,13 @@ export function renderCvHtml(common, profile, lang, options = {}) {
     )
     .join('\n');
 
-  const skillsHtml = p.skills
+  const experience = p.experience ?? c.experience;
+  const skills = p.skills ?? c.skills;
+  const websiteHtml = c.contact.websiteUrl
+    ? `\n        <a href="${c.contact.websiteUrl}">${svgIcon(icons.globe)}${c.contact.websiteLabel}</a>`
+    : '';
+
+  const skillsHtml = skills
     .map(
       (group) => `        <div>
           <div class="sg">${group.group}</div>
@@ -82,7 +88,7 @@ export function renderCvHtml(common, profile, lang, options = {}) {
         <span>${svgIcon(icons.phone)}${c.contact.phone}</span>
         <span>${svgIcon(icons.email)}${c.contact.email}</span>
         <span>${svgIcon(icons.location)}${c.contact.location}</span>
-        <a href="${c.contact.linkedinUrl}">${svgIcon(icons.linkedin)}${c.contact.linkedinLabel}</a>
+        <a href="${c.contact.linkedinUrl}">${svgIcon(icons.linkedin)}${c.contact.linkedinLabel}</a>${websiteHtml}
       </div>
     </header>
 
@@ -94,7 +100,7 @@ export function renderCvHtml(common, profile, lang, options = {}) {
     <section>
       <h2>${c.headings.experience}</h2>
       <div class="tl">
-${renderTimelineEntries(p.experience)}
+${renderTimelineEntries(experience)}
       </div>
     </section>
 

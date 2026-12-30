@@ -48,7 +48,7 @@ const Hero: React.FC = () => {
             <span className="relative inline-flex rounded-full h-2 w-2 bg-amber-400"></span>
           </span>
           <span className="font-mono text-xs tracking-wider">
-            Freelance Engineer &bull; Open to Opportunities
+            Senior Firmware &amp; Embedded Systems Engineer &bull; Open to Opportunities
           </span>
         </div>
 
